@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="5-algaritm"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 05:28:24 TK"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMTswNToxOTozOSBUSzsyNjcw"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLTJNVlE1MlQ7MjAyNi0xMi0wMTswNToyODoyNCBUSzsxOzI3NzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yosh" type="Integer" array="False" size=""/>
+            <input variable="yosh"/>
+            <output expression="2026 - yosh" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
